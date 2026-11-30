@@ -51,7 +51,7 @@ The dynamic header is powered by a lightweight JavaScript file. It listens to th
 
 ### 🔗 Ready to upgrade your forum?
 
-[![Get Theme](https://img.shields.io/badge/🎨_GET_THEME-16222A?style=for-the-badge&logoColor=white)](https://share.google/apdN5aHzO1dj2Ezrg)
+[![Get Theme](https://img.shields.io/badge/🎨_GET_THEME-16222A?style=for-the-badge&logoColor=white)](https://share.google/AsZLC8IsLqgPbIvh9)
 
 </div>
 
@@ -77,7 +77,7 @@ Once installed, navigate to the Theme Settings to customize your colors. We have
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-3A6073?style=for-the-badge&logoColor=white)](https://share.google/apdN5aHzO1dj2Ezrg)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-3A6073?style=for-the-badge&logoColor=white)](https://share.google/AsZLC8IsLqgPbIvh9)
 
 </div>
 
@@ -130,7 +130,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start customizing your forum today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF3366?style=for-the-badge&logoColor=white)](https://share.google/apdN5aHzO1dj2Ezrg)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF3366?style=for-the-badge&logoColor=white)](https://share.google/AsZLC8IsLqgPbIvh9)
 
 <sub>Crafted with precision and ❤️ by the IPS Community Dynamic Theme community</sub>
 
